@@ -5,7 +5,7 @@ Writes one deadpan excuse from an alarm clock to /output/entry.txt.
 The line won a blind 14-candidate tournament: three escalating beats
 (the dog ate the snooze button, then the clock, then the clock reports
 from inside the dog), straight-faced, no explanation of the joke.
-Deterministic: the same line, byte for byte, on every run.
+Deterministic: the same line, byte for byte, on every run, every morning.
 """
 
 import os
